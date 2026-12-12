@@ -3,8 +3,8 @@
   <article class="publication">
     <div class="publication-title">Memory-Based Algorithmic Collusion</div>
     <p class="publication-authors">
-      with <a href="https://hongyeliu-econ.github.io/" target="_blank" rel="noopener noreferrer">Hongye Liu</a>
-    </p>, <a href="https://zhaowei-econ.github.io/" target="_blank" rel="noopener noreferrer">Wei Zhao</a>
+      with <a href="https://hongyeliu-econ.github.io/" target="_blank" rel="noopener noreferrer">Hongye Liu</a>, 
+      <a href="https://zhaowei-econ.github.io/" target="_blank" rel="noopener noreferrer">Wei Zhao</a>
     </p>
     <div class="publication-meta">
       <a href="https://xz-econ.github.io/Papers/MbAC.pdf" target="_blank" rel="noopener noreferrer">Latest Version (Dec 2026)</a>
