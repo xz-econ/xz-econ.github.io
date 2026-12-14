@@ -7,7 +7,7 @@
       <a href="https://zhaowei-econ.github.io/" target="_blank" rel="noopener noreferrer">Wei Zhao</a>
     </p>
     <div class="publication-meta">
-      <a href="https://xz-econ.github.io/Papers/MbAC.pdf" target="_blank" rel="noopener noreferrer">Latest Version (Dec 2026)</a>
+      <a href="https://arxiv.org/abs/2612.18408" target="_blank" rel="noopener noreferrer">Latest Version (Dec 2026)</a>
     </div>
   </article>
 
